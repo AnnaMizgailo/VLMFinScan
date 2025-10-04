@@ -1,2 +1,4 @@
 venv
 .env
+ground_truth_cleaned.csv
+ground_truth_items_cleaned.csv
